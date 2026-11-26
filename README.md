@@ -2,7 +2,7 @@
 
 **[Open the live demo →](https://superposition-fc23.github.io/freight-exceptions-copilot/)** &nbsp;·&nbsp; [The case: requirements and prototype](https://superposition-fc23.github.io/freight-exceptions-copilot/case/)
 
-A self-serve exceptions dashboard for a digital freight forwarder's customers. It started as a 45-minute, AI-assisted product case (requirements plus a front-end prototype) and was then built out, one commit at a time, into a working stack: retrieval over a resolution playbook, a model router, a deterministic guard, citation checks, ops corrections with a kill switch, and live evals.
+A self-serve exceptions dashboard for a digital freight forwarder's customers. It was built out, one commit at a time, into a working stack: retrieval over a resolution playbook, a model router, a deterministic guard, citation checks, ops corrections with a kill switch, and live evals.
 
 The hosted demo replays responses recorded from a live run, so it needs no API key; the header says so. Run it locally for live Claude calls.
 
